@@ -1,0 +1,11 @@
+{
+    "name": "vuxuanhiep/lab04-clinic-portal",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Support/helpers.php"
+        ]
+    }
+}

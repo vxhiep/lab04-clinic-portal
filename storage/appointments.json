@@ -1,0 +1,56 @@
+[
+    {
+        "id": "APT001",
+        "patient_name": "Vũ Xuân Hiệp",
+        "email": "vuh266882@gmail.com",
+        "phone": "0382321281",
+        "specialty": "dermatology",
+        "symptoms": "Bị nổi ban đỏ",
+        "created_at": "2026-06-14 02:31:27"
+    },
+    {
+        "id": "APT002",
+        "patient_name": "Nguyễn Trần Minh Anh",
+        "email": "minhanh.nguyen@gmail.com",
+        "phone": "0903123456",
+        "specialty": "pediatrics",
+        "symptoms": "Bé bị sốt cao kèm ho khan liên tục từ tối qua, gia đình mong muốn đặt lịch khám sớm với bác sĩ trưởng khoa",
+        "created_at": "2026-06-14 03:37:04"
+    },
+    {
+        "id": "APT003",
+        "patient_name": "Trần Hoàng Bách",
+        "email": "bach.tran@gmail.com",
+        "phone": "0918776655",
+        "specialty": "cardiology",
+        "symptoms": "Người bệnh có hiện tượng tức ngực trái khi vận động mạnh, thỉnh thoảng khó thở về đêm.",
+        "created_at": "2026-06-14 03:45:23"
+    },
+    {
+        "id": "APT004",
+        "patient_name": "Lê Thị Ngọc Chi",
+        "email": "ngocchi.le@gmail.com",
+        "phone": "0955 666 777",
+        "specialty": "dermatology",
+        "symptoms": "Xuất hiện mẩn đỏ, ngứa rát dị ứng vùng da mặt sau khi sử dụng mỹ phẩm mới",
+        "created_at": "2026-06-14 03:48:11"
+    },
+    {
+        "id": "APT005",
+        "patient_name": "Phạm Vũ Hải Đăng",
+        "email": "haidang.pham@gmail.com",
+        "phone": "02839301234",
+        "specialty": "internal_medicine",
+        "symptoms": "Khám sức khỏe tổng quát định kỳ, kiểm tra chỉ số đường huyết và tư vấn chế độ dinh dưỡng",
+        "created_at": "2026-06-14 04:23:57"
+    },
+    {
+        "id": "APT006",
+        "patient_name": "<script>alert('Tấn công XSS')<\/script>",
+        "email": "an.nguyen@gmail.com",
+        "phone": "0967086142",
+        "specialty": "pediatrics",
+        "symptoms": "Khó thở",
+        "created_at": "2026-06-14 04:28:03"
+    }
+]
